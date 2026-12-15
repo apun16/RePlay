@@ -68,11 +68,13 @@ A hardware-ready pseudo-3D steering game built with Python and Pygame, implement
 
 ### Run locally
 
+From the repository root:
+
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
-python main.py
+python -m pip install -r requirements.txt
+python games/frontend/main.py
 ```
 
 ### Controls
@@ -89,8 +91,8 @@ The game consumes normalized steering through the `SteeringSource` protocol in
 ### Verify
 
 ```bash
-python -m py_compile main.py
-SDL_VIDEODRIVER=dummy python main.py --smoke-test
+python -m py_compile games/frontend/main.py
+SDL_VIDEODRIVER=dummy python games/frontend/main.py --smoke-test
 ```
 
 ## Skyward Journey (Level 1)
